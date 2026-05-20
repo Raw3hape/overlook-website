@@ -8,7 +8,7 @@ const steps = [
   {
     icon: Download,
     title: "Download the App",
-    description: "Get Overlook from the App Store and create your free account"
+    description: "Get Overlook from the App Store and start learning with no account required"
   },
   {
     icon: Target,
@@ -23,7 +23,7 @@ const steps = [
   {
     icon: Award,
     title: "Get Feedback & Improve",
-    description: "Receive detailed AI analysis and track your progress over time"
+    description: "Receive detailed photo feedback and track your progress over time"
   }
 ];
 

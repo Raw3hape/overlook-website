@@ -28,7 +28,7 @@ export default function CTASection() {
 
           <div className="flex flex-wrap gap-6 justify-center items-center mb-12">
             <a
-              href="https://apps.apple.com/app/overlook"
+              href="https://apps.apple.com/app/id6749149584"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center gap-3 px-10 py-5 gold-gradient text-black font-bold rounded-full hover:shadow-lg hover:shadow-gold-500/30 transition-all text-lg"
@@ -38,7 +38,7 @@ export default function CTASection() {
             </a>
             
             <p className="text-gray-400">
-              Coming soon to the App Store
+              Available on the App Store
             </p>
           </div>
 

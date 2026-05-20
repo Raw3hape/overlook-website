@@ -1,7 +1,7 @@
 {
-  "name": "Overlook - AI Photography Companion",
+  "name": "Overlook - Photography Companion",
   "short_name": "Overlook",
-  "description": "Learn photography by shooting, not reading. AI-powered real-time feedback for better photos.",
+  "description": "Learn photography by shooting, not reading. Instant feedback for better photos.",
   "theme_color": "#FFB800",
   "background_color": "#0A0A0A",
   "display": "standalone",

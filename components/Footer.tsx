@@ -26,7 +26,7 @@ export default function Footer() {
               <span className="text-gradient">Overlook</span>
             </Link>
             <p className="text-gray-400 text-sm mb-4 max-w-sm">
-              Master photography through practice. Complete challenges, get AI feedback, 
+              Master photography through practice. Complete challenges, get photo feedback,
               and track your improvement.
             </p>
             <div className="flex gap-4">
@@ -74,7 +74,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://apps.apple.com/app/overlook"
+                  href="https://apps.apple.com/app/id6749149584"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-400 hover:text-white text-sm transition-colors"
@@ -106,7 +106,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:support@overlook.app"
+                  href="mailto:mikitaserg08@gmail.com"
                   className="text-gray-400 hover:text-white text-sm transition-colors"
                 >
                   Contact Support
@@ -129,7 +129,7 @@ export default function Footer() {
               Terms
             </Link>
             <a
-              href="https://apps.apple.com/app/overlook"
+              href="https://apps.apple.com/app/id6749149584"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"

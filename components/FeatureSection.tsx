@@ -20,7 +20,7 @@ const features = [
   },
   {
     icon: Sparkles,
-    title: "AI-Powered Analysis",
+    title: "Personalized Photo Critique",
     description: "Get detailed feedback on every photo with scores for technical execution, visual impact, and overall quality",
     image: "/overlook-website/images/6x9_1-1.png",
     details: [
