@@ -11,7 +11,7 @@ export default function PrivacyPage() {
             Overlook is designed with your privacy in mind. We collect only the minimum information necessary:
           </p>
           <ul className="list-disc list-inside text-gray-300 mb-6">
-            <li>Photos you capture or import for AI analysis (the image leaves your device only when you start an analysis, is processed immediately, and is not stored)</li>
+            <li>Photos you capture or import for photo analysis (the image leaves your device only when you start an analysis, is processed immediately, and is not stored)</li>
             <li>Challenge completion data to track your progress (stored on your device)</li>
             <li>Anonymous usage analytics to improve the app (see below)</li>
             <li>Anonymous crash reports (see below)</li>
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">How We Use Your Information</h2>
           <ul className="list-disc list-inside text-gray-300 mb-6">
-            <li>Provide AI-powered photo analysis and feedback</li>
+            <li>Provide photo analysis and feedback</li>
             <li>Track your progress through photography challenges</li>
             <li>Personalize learning recommendations</li>
             <li>Improve our analysis algorithms</li>
@@ -71,12 +71,12 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">Photo Processing</h2>
           <p className="text-gray-300 mb-6">
-            Photos are analyzed using on-device processing whenever possible. When server processing is required, photos are encrypted in transit to our analysis backend (hosted on Vercel, using OpenAI&apos;s API for the underlying vision model), analyzed immediately, and not stored on our servers. Photos are not used to train any AI models.
+            Photos are analyzed using on-device processing whenever possible. When server processing is required, photos are encrypted in transit to our analysis backend (hosted on Vercel, using OpenAI&apos;s API for the underlying vision model), analyzed immediately, and not stored on our servers. Photos are not used to train models.
           </p>
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">Data Security</h2>
           <ul className="list-disc list-inside text-gray-300 mb-6">
-            <li>End-to-end encryption for photo uploads (HTTPS/TLS)</li>
+            <li>HTTPS/TLS encryption for photo uploads</li>
             <li>Photos never persisted on the analysis backend</li>
             <li>Minimal data retention policies</li>
             <li>No third-party advertising or tracking SDKs</li>
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
           <h2 className="text-2xl font-semibold mt-8 mb-4">Third-Party Services</h2>
           <ul className="list-disc list-inside text-gray-300 mb-6">
             <li>
-              <strong>OpenAI API</strong> — for photo analysis. Photos are processed according to OpenAI&apos;s privacy policy and are not used for training their models.
+              <strong>OpenAI API</strong> — for photo analysis. Photos are processed according to OpenAI&apos;s privacy policy and are not used for training models.
             </li>
             <li>
               <strong>Vercel</strong> — for secure API hosting.
@@ -105,7 +105,7 @@ export default function PrivacyPage() {
           <h2 className="text-2xl font-semibold mt-8 mb-4">Your Rights</h2>
           <ul className="list-disc list-inside text-gray-300 mb-6">
             <li>Delete any photo from the app at any time</li>
-            <li>Disable AI analysis features</li>
+            <li>Disable photo analysis features</li>
             <li>Disable anonymous analytics and crash reporting in <strong>Settings → Analytics</strong>. When off, no events leave the device and we do not contribute usage data to Apple&apos;s refund decisions.</li>
             <li>All locally stored data can be removed by deleting the app</li>
             <li>No account or personal information is required to use the app</li>

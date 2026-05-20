@@ -60,7 +60,7 @@ export default function Navigation() {
             Reviews
           </button>
           <a
-            href="https://apps.apple.com/app/overlook"
+            href="https://apps.apple.com/app/id6749149584"
             target="_blank"
             rel="noopener noreferrer"
             className="ml-4 px-6 py-2 gold-gradient text-black font-medium rounded-full hover:shadow-lg hover:shadow-gold-500/20 transition-all flex items-center gap-2"
@@ -112,7 +112,7 @@ export default function Navigation() {
                 Reviews
               </button>
               <a
-                href="https://apps.apple.com/app/overlook"
+                href="https://apps.apple.com/app/id6749149584"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4 px-6 py-2 gold-gradient text-black font-medium rounded-full text-center flex items-center justify-center gap-2"

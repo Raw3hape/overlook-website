@@ -4,7 +4,7 @@ export default function TermsPage() {
       <div className="container mx-auto px-6 max-w-4xl">
         <h1 className="text-4xl font-bold mb-8">Terms of Service</h1>
         <div className="prose prose-invert max-w-none">
-          <p className="text-gray-400 mb-8">Last updated: January 30, 2025</p>
+          <p className="text-gray-400 mb-8">Last updated: May 20, 2026</p>
           
           <h2 className="text-2xl font-semibold mt-8 mb-4">1. Acceptance of Terms</h2>
           <p className="text-gray-300 mb-6">
@@ -15,19 +15,18 @@ export default function TermsPage() {
           <h2 className="text-2xl font-semibold mt-8 mb-4">2. Description of Service</h2>
           <p className="text-gray-300 mb-6">
             Overlook is a photography learning application that provides challenges, 
-            AI-powered photo analysis, and educational content to help users improve 
+            personalized photo feedback, and educational content to help users improve
             their photography skills.
           </p>
 
-          <h2 className="text-2xl font-semibold mt-8 mb-4">3. User Account</h2>
+          <h2 className="text-2xl font-semibold mt-8 mb-4">3. No Account Required</h2>
           <p className="text-gray-300 mb-4">
-            To use certain features of the App, you may need to create an account. You agree to:
+            Overlook does not require an account for the app features currently available. You agree to:
           </p>
           <ul className="list-disc list-inside text-gray-300 mb-6">
-            <li>Provide accurate and complete information</li>
-            <li>Maintain the security of your account credentials</li>
-            <li>Notify us immediately of any unauthorized use</li>
-            <li>Be responsible for all activities under your account</li>
+            <li>Use the App only for lawful personal photography learning purposes</li>
+            <li>Keep your device and local app data secure</li>
+            <li>Review updated terms before using any future account-based features</li>
           </ul>
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">4. Acceptable Use</h2>
@@ -73,28 +72,28 @@ export default function TermsPage() {
           <h2 className="text-2xl font-semibold mt-8 mb-4">9. Modifications to Terms</h2>
           <p className="text-gray-300 mb-6">
             We reserve the right to modify these terms at any time. We will notify users 
-            of significant changes through the App or via email. Your continued use of the 
+            of significant changes through the App or website. Your continued use of the
             App after changes constitutes acceptance of the modified terms.
           </p>
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">10. Termination</h2>
           <p className="text-gray-300 mb-6">
-            We reserve the right to terminate or suspend your account at any time for 
+            We reserve the right to restrict or suspend access to the App at any time for
             violation of these terms or for any other reason at our sole discretion.
           </p>
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">11. Governing Law</h2>
           <p className="text-gray-300 mb-6">
             These terms shall be governed by and construed in accordance with the laws 
-            of the jurisdiction in which Overlook operates, without regard to its conflict 
+            applicable to the app owner, without regard to its conflict
             of law principles.
           </p>
 
           <h2 className="text-2xl font-semibold mt-8 mb-4">12. Contact Information</h2>
           <p className="text-gray-300">
             For questions about these Terms of Service, please contact us at{" "}
-            <a href="mailto:legal@overlook.app" className="text-gold-500 hover:underline">
-              legal@overlook.app
+            <a href="mailto:mikitaserg08@gmail.com" className="text-gold-500 hover:underline">
+              mikitaserg08@gmail.com
             </a>
           </p>
         </div>

@@ -24,13 +24,13 @@ export default function HeroSection() {
             </h1>
             
             <p className="text-xl text-gray-300 mb-8 max-w-lg">
-              Complete challenges, get AI-powered feedback, and track your improvement 
+              Complete challenges, get instant photo feedback, and track your improvement
               with every photo you take.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-12">
               <a
-                href="https://apps.apple.com/app/overlook"
+                href="https://apps.apple.com/app/id6749149584"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center gap-2 px-8 py-4 gold-gradient text-black font-semibold rounded-full hover:shadow-lg hover:shadow-gold-500/30 transition-all"
@@ -41,7 +41,7 @@ export default function HeroSection() {
             </div>
 
             <p className="text-gray-400">
-              Coming soon to the App Store
+              Available on the App Store
             </p>
           </motion.div>
 

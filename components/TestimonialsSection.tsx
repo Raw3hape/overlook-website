@@ -12,7 +12,7 @@ const testimonials = [
     role: "Professional Photographer",
     avatar: "/overlook-website/images/Sarah.png",
     rating: 5,
-    content: "The challenges pushed me out of my comfort zone. I've been shooting for 10 years, but Overlook helped me see compositions I was missing. The AI feedback is surprisingly accurate.",
+    content: "The challenges pushed me out of my comfort zone. I've been shooting for 10 years, but Overlook helped me see compositions I was missing. The feedback is surprisingly accurate.",
   },
   {
     id: 2,
